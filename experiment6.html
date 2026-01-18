@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Experiment 6 | AIML PROJECT</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Segoe UI", Arial, sans-serif;
+    background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+    color:white;
+}
+
+/* NAVBAR */
+nav{
+    padding:16px 70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:bold;
+}
+
+.nav-center{
+    background:rgba(255,255,255,0.12);
+    padding:6px;
+    border-radius:40px;
+}
+
+.nav-center a{
+    padding:9px 20px;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+}
+
+/* CONTENT */
+.container{
+    padding:50px 80px;
+    max-width:1000px;
+}
+
+h1{
+    font-size:40px;
+    margin-bottom:25px;
+}
+
+.section{
+    background:rgba(255,255,255,0.12);
+    padding:30px;
+    border-radius:22px;
+    margin-bottom:25px;
+}
+
+.section h2{
+    margin-bottom:10px;
+    color:#cfc9ff;
+}
+
+.section p{
+    font-size:16px;
+    line-height:1.7;
+    color:#e0dcff;
+}
+
+pre{
+    background:rgba(0,0,0,0.45);
+    padding:20px;
+    border-radius:14px;
+    margin-top:10px;
+    overflow-x:auto;
+    font-size:14px;
+}
+
+/* OUTPUT IMAGE */
+.output-img{
+    margin-top:15px;
+    background:rgba(255,255,255,0.08);
+    padding:20px;
+    border-radius:18px;
+    display:inline-block;
+}
+.output-img img{
+    max-width:100%;
+    border-radius:12px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">AIML PROJECT</div>
+    <div class="nav-center">
+        <a href="practical.html">Back to Practical</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <h1>Experiment 6</h1>
+
+    <!-- TITLE -->
+    <div class="section">
+        <h2>Title</h2>
+        <p>
+            Create a web page that has a button in the centre of the page.
+            Using mouse events, change the message in the status bar.
+        </p>
+    </div>
+
+    <!-- AIM -->
+    <div class="section">
+        <h2>Aim</h2>
+        <p>
+            To design a web page using HTML and JavaScript that changes the
+            status bar message using mouse over and mouse out events.
+        </p>
+    </div>
+
+    <!-- CODE (TEXTBOOK STYLE – IMAGE CODE TYPE) -->
+    <div class="section">
+        <h2>Code</h2>
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Mouse Events&lt;/title&gt;
+
+&lt;script&gt;
+function show(){
+    window.status="Mouse Over the Button";
+}
+function hide(){
+    window.status="Mouse Out of the Button";
+}
+&lt;/script&gt;
+
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;center&gt;
+&lt;button onmouseover="show()" onmouseout="hide()"&gt;
+Click Here
+&lt;/button&gt;
+&lt;/center&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+    </div>
+
+    <!-- OUTPUT -->
+    <div class="section">
+        <h2>Output</h2>
+        <p>
+            When the mouse pointer is moved over the button, a message appears
+            in the status bar. When the mouse pointer is moved out, the message changes.
+        </p>
+
+        <div class="output-img">
+            <img src="e6.jpeg" alt="Experiment 6 Output Image">
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
